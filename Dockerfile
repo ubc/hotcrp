@@ -1,5 +1,5 @@
 
-FROM ghcr.io/ubc/php:8.3.38-fpm
+FROM php:8.3.38-fpm
 
 RUN docker-php-ext-install mysqli
 
