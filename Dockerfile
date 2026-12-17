@@ -5,6 +5,7 @@ RUN docker-php-ext-install mysqli
 
 
 RUN apt-get update && \
+    apt-get upgrade -y && \
     apt-get install -y \
         zlib1g-dev libzip-dev \
 	libicu-dev libgmp-dev \
